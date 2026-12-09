@@ -1,0 +1,481 @@
+{
+  "schema_version": "1.0",
+  "is_sample": true,
+  "sample_note": "示例数据，仅用于前端开发，不对应真实财报。",
+  "meta": {
+    "company_id": "300003.SZ",
+    "company_name": "乐普医疗",
+    "period": "2023FY",
+    "report_version": "annual-2023-v1",
+    "l0_data_version": "l0-2023-v1",
+    "skeleton_version": "medical-device-v0.1",
+    "l1_rule_version": "l1-v0.7",
+    "l2_version": "l2-v0.1",
+    "snapshot_id": "snap-300003SZ-2023FY-v1",
+    "coverage": {
+      "expected_documents": 3,
+      "present_documents": 3,
+      "missing_documents": []
+    }
+  },
+  "nodes": [
+    {
+      "node_id": "gross_margin",
+      "name": "毛利率",
+      "definition": "（营业收入 - 营业成本）/ 营业收入",
+      "unit": "%",
+      "metric_class": "special",
+      "skeleton_role": "special",
+      "activation": {
+        "active": true,
+        "rank": null,
+        "importance": "industry_key",
+        "confidence": 0.85,
+        "reasons": [
+          "skeleton_industry_key",
+          "evidence_supported"
+        ]
+      },
+      "company": {
+        "value": 60,
+        "period": "2023FY",
+        "source_ids": [
+          "src-001"
+        ]
+      },
+      "baseline": {
+        "p25": 52,
+        "p50": 58,
+        "p75": 64,
+        "sample_size": 8,
+        "sample_sufficient": true,
+        "peer_ids": [
+          "SAMPLE.PEER.01",
+          "SAMPLE.PEER.02",
+          "SAMPLE.PEER.03"
+        ],
+        "period": "2023FY",
+        "unit": "%",
+        "structural_note": "医疗器械高毛利是常态，低于行业基线才值得关注"
+      },
+      "series": [
+        {
+          "period": "2021FY",
+          "value": 64,
+          "yoy": null
+        },
+        {
+          "period": "2022FY",
+          "value": 62,
+          "yoy": -0.0312
+        },
+        {
+          "period": "2023FY",
+          "value": 60,
+          "yoy": -0.0323
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev-gross_margin-001",
+          "type": "numeric",
+          "source_id": "src-001",
+          "page": 57,
+          "quote": "示例：毛利率为 60%。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.9
+        },
+        {
+          "evidence_id": "ev-gross_margin-002",
+          "type": "original_text",
+          "source_id": "src-001",
+          "page": 58,
+          "quote": "示例：公司披露产品结构优化、海外市场拓展和渠道效率变化。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.85
+        },
+        {
+          "evidence_id": "ev-gross_margin-003",
+          "type": "counter",
+          "source_id": "src-002",
+          "page": 12,
+          "quote": "示例：集采降价与医保支付调整可能带来价格压力。",
+          "period": "2023FY",
+          "direction": "oppose",
+          "confidence": 0.7
+        }
+      ],
+      "events": []
+    },
+    {
+      "node_id": "registration_count",
+      "name": "注册证数量",
+      "definition": "有效医疗器械注册证数量",
+      "unit": "个",
+      "metric_class": "unique",
+      "skeleton_role": "unique",
+      "activation": {
+        "active": true,
+        "rank": null,
+        "importance": "industry_key",
+        "confidence": 0.8,
+        "reasons": [
+          "skeleton_industry_key",
+          "evidence_supported"
+        ]
+      },
+      "company": {
+        "value": 15,
+        "period": "2023FY",
+        "source_ids": [
+          "src-001"
+        ]
+      },
+      "baseline": {
+        "p25": 9,
+        "p50": 13,
+        "p75": 17,
+        "sample_size": 8,
+        "sample_sufficient": true,
+        "peer_ids": [
+          "SAMPLE.PEER.01",
+          "SAMPLE.PEER.02",
+          "SAMPLE.PEER.03"
+        ],
+        "period": "2023FY",
+        "unit": "个",
+        "structural_note": "注册证数量反映产品管线与合规储备"
+      },
+      "series": [
+        {
+          "period": "2021FY",
+          "value": 17,
+          "yoy": null
+        },
+        {
+          "period": "2022FY",
+          "value": 16,
+          "yoy": -0.0588
+        },
+        {
+          "period": "2023FY",
+          "value": 15,
+          "yoy": -0.0625
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev-registration_count-001",
+          "type": "numeric",
+          "source_id": "src-001",
+          "page": 57,
+          "quote": "示例：注册证数量为 15个。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.9
+        },
+        {
+          "evidence_id": "ev-registration_count-002",
+          "type": "original_text",
+          "source_id": "src-001",
+          "page": 58,
+          "quote": "示例：公司披露产品结构优化、海外市场拓展和渠道效率变化。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.85
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt-registration_count-001",
+          "event_type": "registration_approval",
+          "event_date": "2023-06-01",
+          "direction": "positive",
+          "summary": "示例：新增注册证获批，扩充产品管线。",
+          "source_id": "src-003"
+        }
+      ]
+    },
+    {
+      "node_id": "receivables_days",
+      "name": "应收账款周转天数",
+      "definition": "应收账款平均余额 / 营业收入 × 365",
+      "unit": "天",
+      "metric_class": "special",
+      "skeleton_role": "special",
+      "activation": {
+        "active": true,
+        "rank": null,
+        "importance": "industry_key",
+        "confidence": 0.8,
+        "reasons": [
+          "skeleton_industry_key",
+          "evidence_supported"
+        ]
+      },
+      "company": {
+        "value": 150,
+        "period": "2023FY",
+        "source_ids": [
+          "src-001"
+        ]
+      },
+      "baseline": {
+        "p25": 95,
+        "p50": 115,
+        "p75": 135,
+        "sample_size": 8,
+        "sample_sufficient": true,
+        "peer_ids": [
+          "SAMPLE.PEER.01",
+          "SAMPLE.PEER.02",
+          "SAMPLE.PEER.03"
+        ],
+        "period": "2023FY",
+        "unit": "天",
+        "structural_note": "医院回款周期较长，应收天数天然偏高"
+      },
+      "series": [
+        {
+          "period": "2021FY",
+          "value": 130,
+          "yoy": null
+        },
+        {
+          "period": "2022FY",
+          "value": 140,
+          "yoy": 0.0769
+        },
+        {
+          "period": "2023FY",
+          "value": 150,
+          "yoy": 0.0714
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev-receivables_days-001",
+          "type": "numeric",
+          "source_id": "src-001",
+          "page": 57,
+          "quote": "示例：应收账款周转天数为 150天。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.9
+        },
+        {
+          "evidence_id": "ev-receivables_days-002",
+          "type": "original_text",
+          "source_id": "src-001",
+          "page": 58,
+          "quote": "示例：公司披露产品结构优化、海外市场拓展和渠道效率变化。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.85
+        }
+      ],
+      "events": []
+    },
+    {
+      "node_id": "centralized_procurement_share",
+      "name": "集采产品收入占比",
+      "definition": "集采中标产品收入 / 营业收入",
+      "unit": "%",
+      "metric_class": "unique",
+      "skeleton_role": "none",
+      "activation": {
+        "active": true,
+        "rank": 1,
+        "importance": "high",
+        "confidence": 0.8,
+        "reasons": [
+          "company_key_high",
+          "evidence_supported"
+        ]
+      },
+      "company": {
+        "value": 30,
+        "period": "2023FY",
+        "source_ids": [
+          "src-001"
+        ]
+      },
+      "baseline": null,
+      "series": [
+        {
+          "period": "2021FY",
+          "value": 20,
+          "yoy": null
+        },
+        {
+          "period": "2022FY",
+          "value": 25,
+          "yoy": 0.25
+        },
+        {
+          "period": "2023FY",
+          "value": 30,
+          "yoy": 0.2
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev-centralized_procurement_share-001",
+          "type": "numeric",
+          "source_id": "src-001",
+          "page": 57,
+          "quote": "示例：集采产品收入占比为 30%。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.9
+        },
+        {
+          "evidence_id": "ev-centralized_procurement_share-002",
+          "type": "original_text",
+          "source_id": "src-001",
+          "page": 58,
+          "quote": "示例：公司披露产品结构优化、海外市场拓展和渠道效率变化。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.85
+        },
+        {
+          "evidence_id": "ev-centralized_procurement_share-003",
+          "type": "counter",
+          "source_id": "src-002",
+          "page": 12,
+          "quote": "示例：集采降价与医保支付调整可能带来价格压力。",
+          "period": "2023FY",
+          "direction": "oppose",
+          "confidence": 0.7
+        }
+      ],
+      "events": [
+        {
+          "event_id": "evt-centralized_procurement_share-001",
+          "event_type": "centralized_procurement",
+          "event_date": "2023-05-20",
+          "direction": "negative",
+          "summary": "示例：集采中标价下降，相关产品收入占比变化。",
+          "source_id": "src-002"
+        }
+      ]
+    },
+    {
+      "node_id": "overseas_revenue_share",
+      "name": "海外收入占比",
+      "definition": "海外收入 / 营业收入",
+      "unit": "%",
+      "metric_class": "universal",
+      "skeleton_role": "none",
+      "activation": {
+        "active": true,
+        "rank": 2,
+        "importance": "medium",
+        "confidence": 0.75,
+        "reasons": [
+          "company_key_medium",
+          "evidence_supported"
+        ]
+      },
+      "company": {
+        "value": 15,
+        "period": "2023FY",
+        "source_ids": [
+          "src-001"
+        ]
+      },
+      "baseline": null,
+      "series": [
+        {
+          "period": "2021FY",
+          "value": 18,
+          "yoy": null
+        },
+        {
+          "period": "2022FY",
+          "value": 17,
+          "yoy": -0.0556
+        },
+        {
+          "period": "2023FY",
+          "value": 15,
+          "yoy": -0.1176
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev-overseas_revenue_share-001",
+          "type": "numeric",
+          "source_id": "src-001",
+          "page": 57,
+          "quote": "示例：海外收入占比为 15%。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.9
+        },
+        {
+          "evidence_id": "ev-overseas_revenue_share-002",
+          "type": "original_text",
+          "source_id": "src-001",
+          "page": 58,
+          "quote": "示例：公司披露产品结构优化、海外市场拓展和渠道效率变化。",
+          "period": "2023FY",
+          "direction": "support",
+          "confidence": 0.85
+        }
+      ],
+      "events": []
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge-001",
+      "from": "centralized_procurement_share",
+      "to": "gross_margin",
+      "relation": "affects",
+      "direction": "negative",
+      "strength": 0.6
+    },
+    {
+      "edge_id": "edge-002",
+      "from": "registration_count",
+      "to": "overseas_revenue_share",
+      "relation": "drives",
+      "direction": "positive",
+      "strength": 0.5
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src-001",
+      "institution": "乐普医疗",
+      "title": "示例：乐普医疗2023年年度报告",
+      "doc_type": "annual_report",
+      "url": "https://example.com/300003.SZ/2023FY/annual.pdf",
+      "published_at": "2024-04-30",
+      "reliability": "primary"
+    },
+    {
+      "source_id": "src-002",
+      "institution": "乐普医疗",
+      "title": "示例：乐普医疗2023年投资者关系活动记录",
+      "doc_type": "announcement",
+      "url": "https://example.com/300003.SZ/2023FY/ir.pdf",
+      "published_at": "2023-11-15",
+      "reliability": "primary"
+    },
+    {
+      "source_id": "src-003",
+      "institution": "示例监管机构",
+      "title": "示例：医疗器械注册审批信息",
+      "doc_type": "regulatory",
+      "url": "https://example.com/regulatory/300003.SZ/2023FY",
+      "published_at": "2023-09-01",
+      "reliability": "primary"
+    }
+  ],
+  "gaps": []
+}

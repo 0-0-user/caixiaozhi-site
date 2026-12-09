@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "is_sample": true,
+  "industry": {
+    "industry_id": "medical_devices",
+    "name": "医疗器械"
+  },
+  "companies": [
+    {
+      "company_id": "688271.SH",
+      "name": "联影医疗",
+      "periods": [
+        {
+          "period": "2023FY",
+          "map_path": "company/688271.SH/2023FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2024FY",
+          "map_path": "company/688271.SH/2024FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2025FY",
+          "map_path": "company/688271.SH/2025FY/map.json",
+          "active_node_count": 5
+        }
+      ]
+    },
+    {
+      "company_id": "300760.SZ",
+      "name": "迈瑞医疗",
+      "periods": [
+        {
+          "period": "2023FY",
+          "map_path": "company/300760.SZ/2023FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2024FY",
+          "map_path": "company/300760.SZ/2024FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2025FY",
+          "map_path": "company/300760.SZ/2025FY/map.json",
+          "active_node_count": 5
+        }
+      ]
+    },
+    {
+      "company_id": "300003.SZ",
+      "name": "乐普医疗",
+      "periods": [
+        {
+          "period": "2023FY",
+          "map_path": "company/300003.SZ/2023FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2024FY",
+          "map_path": "company/300003.SZ/2024FY/map.json",
+          "active_node_count": 5
+        },
+        {
+          "period": "2025FY",
+          "map_path": "company/300003.SZ/2025FY/map.json",
+          "active_node_count": 4
+        }
+      ]
+    }
+  ]
+}

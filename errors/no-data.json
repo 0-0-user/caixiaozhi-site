@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "error_code": "no_data",
+  "message": "该公司该报告期暂无数据。",
+  "details": {
+    "company_id": "300760.SZ",
+    "period": "2026FY"
+  }
+}

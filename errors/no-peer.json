@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "error_code": "no_peer",
+  "message": "该节点没有可比同行，无法计算行业基线。",
+  "details": {
+    "node_id": "registration_count",
+    "period": "2025FY"
+  }
+}

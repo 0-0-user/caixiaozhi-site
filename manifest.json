@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "contract_version": "0.1",
+  "is_sample": true,
+  "industries": [
+    {
+      "industry_id": "medical_devices",
+      "name": "医疗器械"
+    }
+  ],
+  "companies": [
+    {
+      "company_id": "688271.SH",
+      "name": "联影医疗",
+      "industry_id": "medical_devices",
+      "periods": [
+        {
+          "period": "2023FY",
+          "snapshot_id": "snap-688271SH-2023FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/688271.SH/2023FY/map.json"
+        },
+        {
+          "period": "2024FY",
+          "snapshot_id": "snap-688271SH-2024FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/688271.SH/2024FY/map.json"
+        },
+        {
+          "period": "2025FY",
+          "snapshot_id": "snap-688271SH-2025FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/688271.SH/2025FY/map.json"
+        }
+      ]
+    },
+    {
+      "company_id": "300760.SZ",
+      "name": "迈瑞医疗",
+      "industry_id": "medical_devices",
+      "periods": [
+        {
+          "period": "2023FY",
+          "snapshot_id": "snap-300760SZ-2023FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300760.SZ/2023FY/map.json"
+        },
+        {
+          "period": "2024FY",
+          "snapshot_id": "snap-300760SZ-2024FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300760.SZ/2024FY/map.json"
+        },
+        {
+          "period": "2025FY",
+          "snapshot_id": "snap-300760SZ-2025FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300760.SZ/2025FY/map.json"
+        }
+      ]
+    },
+    {
+      "company_id": "300003.SZ",
+      "name": "乐普医疗",
+      "industry_id": "medical_devices",
+      "periods": [
+        {
+          "period": "2023FY",
+          "snapshot_id": "snap-300003SZ-2023FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300003.SZ/2023FY/map.json"
+        },
+        {
+          "period": "2024FY",
+          "snapshot_id": "snap-300003SZ-2024FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300003.SZ/2024FY/map.json"
+        },
+        {
+          "period": "2025FY",
+          "snapshot_id": "snap-300003SZ-2025FY-v1",
+          "skeleton_version": "medical-device-v0.1",
+          "map_path": "company/300003.SZ/2025FY/map.json"
+        }
+      ]
+    }
+  ],
+  "snapshots": [
+    {
+      "snapshot_id": "snap-688271SH-2023FY-v1",
+      "company_id": "688271.SH",
+      "period": "2023FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/688271.SH/2023FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-688271SH-2024FY-v1",
+      "company_id": "688271.SH",
+      "period": "2024FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/688271.SH/2024FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-688271SH-2025FY-v1",
+      "company_id": "688271.SH",
+      "period": "2025FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/688271.SH/2025FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300760SZ-2023FY-v1",
+      "company_id": "300760.SZ",
+      "period": "2023FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300760.SZ/2023FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300760SZ-2024FY-v1",
+      "company_id": "300760.SZ",
+      "period": "2024FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300760.SZ/2024FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300760SZ-2025FY-v1",
+      "company_id": "300760.SZ",
+      "period": "2025FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300760.SZ/2025FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300003SZ-2023FY-v1",
+      "company_id": "300003.SZ",
+      "period": "2023FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300003.SZ/2023FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300003SZ-2024FY-v1",
+      "company_id": "300003.SZ",
+      "period": "2024FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300003.SZ/2024FY/map.json"
+    },
+    {
+      "snapshot_id": "snap-300003SZ-2025FY-v1",
+      "company_id": "300003.SZ",
+      "period": "2025FY",
+      "skeleton_version": "medical-device-v0.1",
+      "map_path": "company/300003.SZ/2025FY/map.json"
+    }
+  ],
+  "notes": "示例数据，仅用于前端开发。"
+}

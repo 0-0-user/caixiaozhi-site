@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "error_code": "missing_source",
+  "message": "证据引用的来源缺失。",
+  "details": {
+    "evidence_id": "ev-gross_margin-001",
+    "source_id": "src-999"
+  }
+}

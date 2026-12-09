@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "error_code": "low_sample",
+  "message": "同行样本不足，基线仅作参考。",
+  "details": {
+    "node_id": "gross_margin",
+    "sample_size": 3,
+    "required": 5
+  }
+}

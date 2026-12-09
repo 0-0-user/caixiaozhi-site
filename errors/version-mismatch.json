@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "error_code": "version_mismatch",
+  "message": "请求的快照版本不存在。",
+  "details": {
+    "snapshot_id": "snap-missing-0000",
+    "requested_by": "frontend"
+  }
+}

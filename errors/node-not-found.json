@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "error_code": "node_not_found",
+  "message": "请求的节点不存在。",
+  "details": {
+    "company_id": "300760.SZ",
+    "period": "2025FY",
+    "node_id": "unknown_node"
+  }
+}
